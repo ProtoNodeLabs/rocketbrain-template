@@ -1,4 +1,4 @@
-# Don't commit actual vault content if you fork this as your live ClaudeBrain
+# Don't commit actual vault content if you fork this as your live RocketBrain
 # The template files (brain/*.md, dev/projects/*.md) are safe to commit.
 # Your real session logs and inbox captures should stay private.
 

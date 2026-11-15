@@ -4,11 +4,11 @@ Architectural and strategic decisions that should not be re-litigated without go
 
 ---
 
-## [Decision title] — YYYY-MM-DD
+## [Decision title]: YYYY-MM-DD
 
 **Decision:** [What was decided]
 
-**Why:** [The reason — constraint, tradeoff, insight, or external factor that drove it]
+**Why:** [The reason: constraint, tradeoff, insight, or external factor that drove it]
 
 **Alternatives considered:** [What else was on the table]
 
@@ -16,7 +16,7 @@ Architectural and strategic decisions that should not be re-litigated without go
 
 ---
 
-## Example: Chose Neon over PlanetScale for all new projects — 2024-11-01
+## Example: Chose Neon over PlanetScale for all new projects: 2024-11-01
 
 **Decision:** Default to Neon (serverless Postgres) for all new projects instead of PlanetScale.
 
@@ -27,4 +27,4 @@ Architectural and strategic decisions that should not be re-litigated without go
 **Still valid if:** Neon's pricing stays competitive and branching keeps working in CI.
 
 ---
-_Add new decisions at the top. Don't delete old ones — they're the record._
+_Add new decisions at the top. Don't delete old ones: they're the record._

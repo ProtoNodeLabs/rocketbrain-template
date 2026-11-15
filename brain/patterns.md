@@ -14,8 +14,8 @@ Things that work well and should be repeated. Claude reads this to avoid reinven
 
 ## Session workflow
 
-- **Wrap-up before switching context:** Always run your wrap-up routine before switching to a new project — prevents losing session state
-- **ClaudeBrain inbox for mid-session captures:** Quick decisions and insights go to `inbox/` during the session, get triaged at wrap-up
+- **Wrap-up before switching context:** Always run your wrap-up routine before switching to a new project, it prevents losing session state
+- **RocketBrain inbox for mid-session captures:** Quick decisions and insights go to `inbox/` during the session, get triaged at wrap-up
 
 ---
 _Add patterns as you discover them. Remove or update when they stop working._
