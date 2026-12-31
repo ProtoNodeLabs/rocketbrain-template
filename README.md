@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained. Use the current [RocketBrain template](https://github.com/kestrium/rocketbrain-template) instead.
+
 # RocketBrain Template
 
 A starter vault for [RocketBrain](https://github.com/ProtoNodeLabs/pnl-claude-workflow): the persistent second brain pattern for Claude Code. Fork this repo, make it private, and give Claude a memory that survives across sessions and machines.
